@@ -1,0 +1,21 @@
+# Local project ignores (auto-added)
+.codegraph/
+.tmp/
+.gradle/
+.kotlin/
+.idea/
+**/build/
+local.properties
+*.iml
+*.jks
+*.keystore
+*.p12
+*.dpapi
+*.pem
+*.key
+*.apk
+*.aab
+.env
+.env.*
+signing/
+dist/

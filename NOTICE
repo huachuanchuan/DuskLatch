@@ -1,0 +1,16 @@
+DuskLatch
+Copyright 2026 DuskLatch contributors
+
+Original DuskLatch code and documentation are licensed under the Apache License,
+Version 2.0. See LICENSE.
+
+Third-party components retain their own copyrights and licenses. Android library
+notices and license texts are in app/src/main/assets/. The Gradle wrapper's
+license and notices are in gradle/wrapper/.
+
+The signed Android package includes the unmodified SPAKE2 Android library
+(spake2-java 2.2.1 with its spake2-c submodule), licensed under LGPL-3.0.
+The DuskLatch-1.2.0-source.zip release asset contains their corresponding
+source under third-party/, in addition to the application source. See README.md
+for instructions on replacing and relinking the library. Modification of these
+libraries and reverse engineering to debug such modifications are permitted.

@@ -1,0 +1,30 @@
+DuskLatch 1.2.0
+
+This app includes AndroidX Activity 1.10.1 and Compose (BOM 2025.04.01,
+Material 3 1.3.2, UI 1.8.0), Copyright The Android Open Source Project.
+Kotlin 2.1.20 and kotlinx.coroutines are provided by JetBrains and contributors.
+These components are licensed under Apache License 2.0. See Apache-2.0.txt.
+https://github.com/androidx/androidx
+https://github.com/JetBrains/kotlin
+https://github.com/Kotlin/kotlinx.coroutines
+
+LibADB Android 3.1.1, Copyright 2021 Muntashir Al-Islam and contributors.
+Used under the Apache License 2.0 option. See Apache-2.0.txt.
+https://github.com/MuntashirAkon/libadb-android/tree/3.1.1
+
+SPAKE2 Android (spake2-java 2.2.1) and its spake2-c submodule,
+Copyright 2021 Muntashir Al-Islam and contributors. Unmodified libraries.
+GNU Lesser General Public License version 3. See LGPL-3.0.txt and GPL-3.0.txt.
+The accompanying source archive includes the library sources and application
+source for rebuilding and relinking. Modification of these libraries and
+reverse engineering for debugging such modifications are permitted.
+https://github.com/MuntashirAkon/spake2-java/tree/2.2.1
+https://github.com/MuntashirAkon/spake2-c/tree/0d15933e5ba3e662cb01245a7ac0dc9fca3eac31
+
+Conscrypt Android 2.5.3, Apache License 2.0.
+See Apache-2.0.txt and Conscrypt-NOTICE.txt.
+https://github.com/google/conscrypt/tree/2.5.3
+
+Bouncy Castle Java 1.81, bcpkix, bcprov and bcutil (jdk15to18).
+See BouncyCastle-LICENSE.html.
+https://github.com/bcgit/bc-java/tree/r1rv81
